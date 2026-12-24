@@ -1,0 +1,6 @@
+data/expenses.csv
+data/budgets.csv
+data/*.tmp
+__pycache__/
+*.pyc
+.pytest_cache/
